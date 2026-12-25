@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Sonic Map">
+<meta name="theme-color" content="#0a0d12"><meta name="color-scheme" content="dark">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="icon-192.png">
+<title>Sonic Map Pocket</title>
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<div class="top"><h1>Sonic Map<small id="stats"></small></h1><button class="icon-btn" id="menu-btn" aria-label="Menu">☰<span class="dot" id="menu-dot" hidden></span></button></div>
+<div class="controls" id="controls" hidden><input type="search" id="q" placeholder="Search songs, artists, tags" autocomplete="off" enterkeyhint="search"><select id="filter" aria-label="Filter"></select><select id="sort" aria-label="Sort"></select></div>
+<ul class="list" id="list"></ul>
+<div class="screen" id="song" hidden></div>
+<div class="sheet-wrap" id="sheet-wrap" hidden><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast" hidden></div>
+<input type="file" id="file" accept=".json,application/json" multiple hidden>
+<script src="core.js"></script>
+<script src="ui.js"></script>
+</body></html>
